@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { asset } from "@/lib/asset";
 
 /**
  * Scroll-driven VERTICAL blind that draws open across the panel.
@@ -100,7 +101,7 @@ export default function BlindsReveal({
       <div className="blind-scene">
         <img
           className="blind-photo"
-          src={image}
+          src={asset(image)}
           alt=""
           loading={priority ? "eager" : "lazy"}
           decoding="async"

@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { site } from "@/lib/site";
+import { asset } from "@/lib/asset";
 import { IconArrow, IconPhone } from "./icons";
 
 const SLATS = 18;
@@ -80,7 +81,7 @@ export default function Hero() {
   return (
     <section className="hero">
       <div className="hero-bg">
-        <img className="hero-photo" src="/img/hero.jpg" alt="" fetchPriority="high" />
+        <img className="hero-photo" src={asset("/img/hero.jpg")} alt="" fetchPriority="high" />
       </div>
 
       <div className="hero-blinds" aria-hidden="true">
